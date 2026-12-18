@@ -4,4 +4,4 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/hnjingkang/makefun-two-hours-late/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/leaderboard)
 [![reward](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/hnjingkang/makefun-two-hours-late/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 
-Entry for [Two Hours Late, One Perfect Excuse](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3) on make.fun. Run: python3 main.py
+One perfect excuse for being two hours late. Entry for the make.fun bounty above; run `python3 main.py` and read `/output/entry.txt`.
